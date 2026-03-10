@@ -1,3 +1,187 @@
-.grid{
-    display: grid;
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+p,
+label {
+    font-weight: 400;
+}
+
+header {
+    background-color: rgb(39, 39, 101);
+    padding: 20px 30px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    align-items: center;
+    margin: 0px auto;
+}
+
+.logo {
+    background-color: white;
+}
+
+.logo img {
+    height: 20px;
+}
+
+.nav-bar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-bar ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.nav-bar ul li a:hover {
+    text-decoration: underline;
+}
+
+/* main */
+main {
+    background-color: #7b7b7b;
+    padding: 20px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.main-container {
+    max-width: 1100px;
+    width: 100%;
+    line-height: 1.6;
+
+}
+
+.first-container {
+    background-color: #002d72;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    border-bottom: 1px solid white;
+    margin-bottom: 20px;
+}
+
+.first-container p {
+    background-color: white;
+    color: #002d72;
+    padding: 10px 20px;
+    display: inline-block;
+}
+
+.second-container {
+    background-color: white;
+    color: black;
+    font-size: 14px;
+    font-weight: bold;
+    border-bottom: 1px solid white;
+    margin-bottom: 20px;
+    border: 1px solid rgb(230, 229, 229);
+}
+
+.title {
+    padding: 15px 25px;
+    border-bottom: 1px solid gray;
+}
+
+h1 {
+    font-size: 1.25rem;
+    line-height: 1.2;
+    font-weight: 400;
+    color: #002d72;
+}
+
+h1 strong {
+    font-size: 1.25rem;
+    font-weight: 800;
+    display: block;
+}
+
+.description {
+    padding: 15px 25px;
+}
+
+.description p {
+    margin-bottom: 15px;
+}
+
+.description p:last-child {
+    margin-bottom: 0;
+}
+
+.form-container {
+    padding: 10px 20px;
+    width: 100%;
+}
+
+label {
+    display: block;
+    margin-bottom: 2px;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"] {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+input:focus {
+    outline: none;
+    border: 2px solid #5787b7;
+}
+
+.radio-main-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.radio-container {
+    border: solid 1px #ccc;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.radio-container input[type="radio"] {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 20px;
+}
+
+button {
+    background-color: rgb(192, 88, 18);
+    padding: 15px 20px;
+    border: none;
+
+    color: white;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1100px;
+    align-items: center;
+    margin: 0px auto;
+    padding: 20px 0 30px;
 }
