@@ -10,12 +10,19 @@
 
 <body>
     <header>
-        <nav >
+        <nav>
             <div class="logo">
-                <img src="logo.png" alt="Berger Montague Logo">
+                <img src="bm-logo.svg" alt="Berger Montague Logo">
             </div>
 
-            <div class="nav-bar">
+            <!-- Botón hamburguesa -->
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="nav-bar" id="navBar">
                 <ul>
                     <li><a href="#">HOME</a></li>
                     <li><a href="#">NEWS</a></li>
@@ -27,13 +34,13 @@
     </header>
     <main>
         <div>
-            <div >
+            <div>
                 <p>TO DO</p>
             </div>
-            <div >
+            <div>
                 <h1>Your Potential Claim with <strong>Berger Montague</strong></h1>
             </div>
-            <div >
+            <div>
                 <p>
                     You were directed here from ClassAction.org regarding marketing emails with misleading subject lines
                     from
@@ -51,7 +58,7 @@
                     next steps.
                 </p>
             </div>
-            <div >
+            <div>
                 <form action="#">
                     <div>
                         <label for="user-name">Please enter your Legal First Name</label>
