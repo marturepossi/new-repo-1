@@ -5,8 +5,14 @@
     box-sizing: border-box;
 }
 
-p,
-label {
+body{
+    background-image: url(https://cases.us.casefunnel.io/bm_oldenville/uat/bm-background.png?v=d330813…);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+p, label {
     font-weight: 400;
 }
 
@@ -19,12 +25,13 @@ nav {
     display: flex;
     justify-content: space-between;
     max-width: 1100px;
-    padding: 0 20px;
     align-items: center;
     margin: 0px auto;
 }
 
-
+.hidden{
+    display: none;
+}
 
 .logo img {
       height: 26px;
@@ -49,7 +56,6 @@ nav {
 
 /* main */
 main {
-    background-color: #7b7b7b;
     padding: 20px 20px;
     display: flex;
     justify-content: center;
@@ -184,4 +190,57 @@ button {
     align-items: center;
     margin: 0px auto;
     padding: 20px 0 30px;
+}
+
+
+/* Mobile */
+@media (max-width:768px){
+    
+    header {
+        background-color: #002d72;
+    padding: 14px 20px;
+    }
+    
+    nav{
+        position:relative;
+        flex-wrap:wrap; 
+    }
+
+    .nav-bar{
+        display:none;
+        width:100%;
+    }
+
+    .nav-bar.active{
+        display:block;
+        background:#002d72;
+        padding: 20px 0px 10px;
+    }
+
+    .nav-bar ul{
+        flex-direction:column;
+        gap:20px;
+        padding: 0;
+    }
+
+    .nav-bar ul li a{
+
+        display:block;
+        color:white;
+    }
+
+    .hamburger{
+        display:flex;
+        flex-direction:column;
+        gap:5px;
+        cursor:pointer;
+        padding: 10px 15px;
+        border: 1px white solid;
+    }
+
+    .hamburger span{
+        width:25px;
+        height:3px;
+        background:white;
+    }
 }

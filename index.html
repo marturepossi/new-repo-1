@@ -10,22 +10,28 @@
 
 <body>
     <header>
-        <nav>
-            <div class="logo">
-                <img src="bm-logo.svg" alt="Berger Montague Logo">
-            </div>
+    <nav>
+        <div class="logo">
+            <img src="bm-logo.svg" alt="Berger Montague Logo">
+        </div>
 
-            <div class="nav-bar">
-                <ul>
-                    <li><a href="#">HOME</a></li>
-                    <li><a href="#">NEWS</a></li>
-                    <li><a href="#">CONTACT US</a></li>
-                    <li><a href="#">LOGIN</a></li>
-                </ul>
-            </div>
-            
-        </nav>
-    </header>
+        <!-- Botón hamburguesa -->
+        <div class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="nav-bar" id="navBar">
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">NEWS</a></li>
+                <li><a href="#">CONTACT US</a></li>
+                <li><a href="#">LOGIN</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
     <main>
         <div class="main-container">
             <div class="row first-container">
@@ -110,5 +116,10 @@
         </div>
     </footer>
 </body>
-
+<script>
+    function toggleMenu(){
+    const nav = document.getElementById("navBar");
+    nav.classList.toggle("active");
+}
+</script>
 </html>
